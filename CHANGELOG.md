@@ -4,6 +4,32 @@ All notable changes to this project will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## [0.14.0-alpha](https://github.com/antropos17/Aegis/compare/aegis-v0.13.0-alpha...aegis-v0.14.0-alpha) (2026-08-24)
+
+
+### Features
+
+* **bench:** B2.5 — confirm the catalogue against the oracle, then score the sensor ([eacb3c9](https://github.com/antropos17/Aegis/commit/eacb3c91b561c577ce39f388ae93477f435243e2))
+* **bench:** B2.5 — confirm the catalogue against the oracle, then score the sensor ([#297](https://github.com/antropos17/Aegis/issues/297)) ([78983b2](https://github.com/antropos17/Aegis/commit/78983b2ec9e2e10d5d856800533056811c760cd2))
+* **health:** sensor health for the secondary detectors, DEGRADED for an unread process table ([4a3a938](https://github.com/antropos17/Aegis/commit/4a3a938505e235b3d7e932fa3553fa0aa3a05ca4))
+* **health:** sensor health for the secondary detectors, DEGRADED for an unread process table ([#295](https://github.com/antropos17/Aegis/issues/295)) ([e1f1615](https://github.com/antropos17/Aegis/commit/e1f1615da7ae32265b61583fb40186a9065c1698))
+* **shared:** project internal events onto an ECS view at the boundary ([6b4470f](https://github.com/antropos17/Aegis/commit/6b4470f87e2b9c90f520180ec374036073ce1034))
+* **shared:** project internal events onto an ECS view at the boundary ([#294](https://github.com/antropos17/Aegis/issues/294)) ([4ddbb3f](https://github.com/antropos17/Aegis/commit/4ddbb3fa987718d484acdf67c96a6e5c528bc112))
+
+
+### Documentation
+
+* fix manifest scope, supported versions, and non-goal wording ([daa8f76](https://github.com/antropos17/Aegis/commit/daa8f764d4db687c77ada6b11130d09d1288c38a))
+* fix manifest scope, supported versions, and non-goal wording ([#288](https://github.com/antropos17/Aegis/issues/288)) ([582841a](https://github.com/antropos17/Aegis/commit/582841a7697ea86c0412620ee83d8309665aaff2))
+* link release verification from README, unpin progress.md Status ([519b413](https://github.com/antropos17/Aegis/commit/519b413909bfe0e329bf0706aad657d058f0f868))
+* link release verification from README, unpin progress.md Status ([215046c](https://github.com/antropos17/Aegis/commit/215046cd0cc3c4f38f83a3d868efd7ad69b9d32b))
+* **memory-bank:** record the 0.13.0-alpha release and the release-PR approval rule ([c2818ad](https://github.com/antropos17/Aegis/commit/c2818ad5cb72bd677f458291fc2abd26dadb40e9))
+* **memory-bank:** record the 0.13.0-alpha release and the release-PR approval rule ([#293](https://github.com/antropos17/Aegis/issues/293)) ([c7e89d6](https://github.com/antropos17/Aegis/commit/c7e89d6cf341d3aa0e49cb013cb0fa7fa2b4977d))
+* purge cut approaches from roadmap and blind-spot table ([3e11fd8](https://github.com/antropos17/Aegis/commit/3e11fd8b8e8397073dcf33880ffdd58a691a819e))
+* purge cut approaches from roadmap and blind-spot table ([#290](https://github.com/antropos17/Aegis/issues/290)) ([d329b15](https://github.com/antropos17/Aegis/commit/d329b1572b03b44d1c0344f290859d5bba7ca813))
+* record the actor-secret-hold flake and name the ETW sidecar ([78e66ac](https://github.com/antropos17/Aegis/commit/78e66ac0adc79a1ca5abc480430ed8b9d19c3484))
+* record the actor-secret-hold flake and name the ETW sidecar ([#296](https://github.com/antropos17/Aegis/issues/296)) ([fd80782](https://github.com/antropos17/Aegis/commit/fd80782c2e0f6f84521df4f41c3bcdca04c994dc))
+
 ## [0.13.0-alpha](https://github.com/antropos17/Aegis/compare/aegis-v0.12.0-alpha...aegis-v0.13.0-alpha) (2026-08-23)
 
 
